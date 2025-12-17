@@ -1,0 +1,72 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.attribution { 
+    font-size: 11px; 
+    text-align: center; 
+    margin-top: 1rem;
+}
+.attribution a {
+    color: white;
+    text-decoration: none;
+}
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-color: rgb(14, 14, 14);
+    font-family: 'Kumbh Sans', sans-serif;
+}
+.profile-card {
+    background-color: rgb(49, 49, 49);
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    text-align: center;
+    width: 350px;
+    color: white;
+}
+.profile-card img{
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+    margin-bottom: 15px;
+}
+.profile-info h1{
+    margin-bottom: 10px;
+    font-size: 1.5rem;
+    line-height: 1.2;
+}
+.profile-info h2{
+    margin-bottom: 20px;
+    font-size: 1rem;
+    color: greenyellow;
+}
+.profile-info p{
+    font-size: 0.9rem;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+.social-links {
+    display: flex;
+    gap: 12px;
+    flex-direction: column;
+}  
+.social_link {
+  display: block;
+  padding: 12px;
+  border-radius: 8px;
+  background-color: rgb(70, 70, 70);
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.social_link:hover {
+  background-color: greenyellow;
+  color: black;
+}
